@@ -1,0 +1,23 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+myenv/
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter & Colab local artifacts
+.ipynb_checkpoints/
+*.zip
+*.npy
+*.tflite
+*.keras
+kit_task*/
+sample_data/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
